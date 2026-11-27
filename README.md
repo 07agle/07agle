@@ -46,7 +46,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=07agle&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=07agle&layout=compact&theme=tokyonight&exclude_repo=University-TDDE83-Python" alt="top languages"/>
 </p>
 
 ---
