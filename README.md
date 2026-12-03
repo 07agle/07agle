@@ -34,7 +34,7 @@
 
 ### 🛠️ Languages & Tools  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,svelte,js,html,css,sass,php,mysql,java,linux,docker,git,figma,blender" />
+  <img src="https://skillicons.dev/icons?i=python,react,svelte,js,html,css,sass,php,mysql,java,linux,docker,git,figma,blender" />
 </p>
 
 ---
